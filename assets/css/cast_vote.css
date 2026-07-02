@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7f8;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    height:75px;
+    background:#0B5D1E;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.flag{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    margin-right:12px;
+}
+
+.logo h2{
+    color:#fff;
+    font-size:28px;
+    font-weight:600;
+}
+
+.backBtn{
+    text-decoration:none;
+    color:#fff;
+    font-size:17px;
+    font-weight:500;
+}
+
+.backBtn i{
+    margin-right:8px;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+/* ================= CARD ================= */
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.10);
+}
+
+.card h1{
+    color:#0B5D1E;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.card p{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+/* ================= SELECT ================= */
+
+label{
+    font-weight:600;
+    display:block;
+    margin-bottom:10px;
+}
+
+select{
+    width:100%;
+    padding:14px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+    margin-bottom:30px;
+}
+
+select:focus{
+    border-color:#0B5D1E;
+    box-shadow:0 0 5px rgba(11,93,30,.3);
+}
+
+/* ================= HEADINGS ================= */
+
+#candidateSection h2{
+    color:#0B5D1E;
+    margin:25px 0 15px;
+}
+
+/* ================= GRID ================= */
+
+#mnaContainer,
+#mpaContainer{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+/* ================= CANDIDATE CARD ================= */
+
+.candidateCard{
+
+    background:#fff;
+
+    border:2px solid #ddd;
+
+    border-radius:12px;
+
+    padding:18px;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.candidateCard:hover{
+
+    border-color:#0B5D1E;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,.10);
+
+}
+
+.candidateCard label{
+
+    display:flex;
+
+    align-items:center;
+
+    cursor:pointer;
+
+}
+
+.candidateCard input[type=radio]{
+
+    transform:scale(1.4);
+
+    margin-right:15px;
+
+}
+
+.candidateCard h3{
+
+    color:#0B5D1E;
+
+    margin-bottom:6px;
+
+    font-size:20px;
+
+}
+
+.candidateCard p{
+
+    color:#555;
+
+    text-align:left;
+
+    margin:3px 0;
+
+}
+
+/* ================= BUTTON ================= */
+
+.submitBtn{
+
+    width:100%;
+
+    margin-top:35px;
+
+    padding:16px;
+
+    border:none;
+
+    background:#28a745;
+
+    color:#fff;
+
+    font-size:18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.submitBtn:hover{
+
+    background:#1f8937;
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+nav{
+
+padding:15px 20px;
+height:auto;
+flex-direction:column;
+gap:15px;
+
+}
+
+.logo h2{
+
+font-size:24px;
+
+}
+
+.card{
+
+padding:20px;
+
+}
+
+#mnaContainer,
+#mpaContainer{
+
+grid-template-columns:1fr;
+
+}
+
+.submitBtn{
+
+font-size:16px;
+
+}
+/* Selected Candidate Card */
+
+.selectedCard{
+
+    border:3px solid #0B5D1E !important;
+
+    background:#f0fff2;
+
+    box-shadow:0 10px 25px rgba(11,93,30,.18);
+
+    transform:scale(1.02);
+
+}
+
+}
